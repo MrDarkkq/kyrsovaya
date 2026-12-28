@@ -135,6 +135,5 @@ int main() {
     std::cout << std::fixed << std::setprecision(2);
     std::cout << "Linear scan : " << linearMs << " ms (found: " << linearFound << ")\n";
     std::cout << "BK-Tree     : " << bkMs << " ms (found: " << bkFound << ")\n";
-
     return 0;
 }
