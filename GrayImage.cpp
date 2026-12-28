@@ -42,6 +42,5 @@ GrayImage GrayImage::resize(int newWidth, int newHeight) const {
             result.pixels[y][x] = top * (1.0 - dy) + bottom * dy;
         }
     }
-
     return result;
 }
